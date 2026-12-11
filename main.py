@@ -7,7 +7,7 @@ The line follows the pattern behind the winning one-liners on similar
 make.fun bounties (leaderboard titles/snippets of The Printer Excuse Open
 and The One-Sentence Dev Horror Story, plus this bounty's judge brief):
 a personified object with agency, a concrete number and detail, and an
-ironic twist ending. Here: the phone holds 1% for six hours while its
+ironic twist ending. Here: the phone stretches 1% for six hours while its
 owner begs it, the charger and the wall socket, then dies one letter
 short of the most important message — the hurried goodbye text the
 judge brief names, warm and self-recognising rather than mocking.
@@ -20,7 +20,7 @@ MAX_CHARS = 140
 
 LINE = (
     "You begged me, the charger, the wall socket — "
-    "I held 1% for six hours, then died one letter short of 'I love you too.'"
+    "I stretched 1% for six hours, then died one letter short of 'I love you too.'"
 )
 
 
